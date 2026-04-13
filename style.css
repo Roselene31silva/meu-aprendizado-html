@@ -1,0 +1,119 @@
+html, body, div, span, applet, object, iframe, /* reset do css do estilo padrão do navegador */
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+margin: 0;
+padding: 0;
+border: 0;
+font-size: 100%;
+font: inherit;
+vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+display: block;
+}
+body {
+line-height: 1;
+}
+ol, ul {
+list-style: none;
+}
+blockquote, q {
+quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+content: '';
+content: none;
+}
+table {
+border-collapse: collapse;
+border-spacing: 0;
+}
+/*aqui começa a estrutura do css*/
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.container {
+    text-align: center; /* Centraliza o texto e a imagem dentro da div */
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 1000; /* Deixa o título bem forte */
+    color: #000000;   /* Tom preto puro e elegante */
+    margin-bottom: 100px;
+    letter-spacing: -1px; /* Dá um ar mais moderno ao título */
+}
+
+img {
+    width: 100%;
+    max-width: 450px; /* Controla o tamanho final da imagem */
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* Sombra suave para dar profundidade */
+}
+
+/* Configuração da Faixa do Título */
+.faixa-titulo {
+    background-color: #b37b7b; /* cor da faixa */
+    width: 100vw;
+    margin-bottom: 50px; /* Espaço que separa o título da imagem */
+    display: flex;
+    justify-content: center;
+    height: 150px;
+    align-items: center;
+}
+
+.faixa-titulo h1 {
+    margin: 0;         /* REMOVE a margem que empurra o texto para cima */
+    padding: 0;
+    color: #000000;
+    font-size: 40px;
+    text-align: center;
+}
+
+.secao-titulo h1 {
+    color: #ffffff;           
+    font-size: 2.2rem;
+    font-weight: bold;
+    marg: 0; 
+}
+
+/* Configuração da Imagem */
+.secao-imagem {
+    display: flex;
+    justify-content: center;
+}
+
+.secao-imagem img {
+    width: 400px;
+    border: 4px solid #333; /* Uma borda fina para combinar com o título */
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+
+/* Garante que a imagem continue centralizada abaixo */
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 450px;
+    border-radius: 15px;
+}
+
